@@ -636,7 +636,7 @@ def readme():
         if c.get('tools'): out += ['Tools: ' + ', '.join(c['tools']) + '.', '']
     out += ['<div dir="rtl">', '']
     for c in CHAPTERS:
-        out += [f'#### {c["ar_title"]}', ''] + [plain(p) + '\n' for p in c['ar']]
+        out += [f'#### {c["ar_title"]}', ''] + [f'<p dir="rtl">{plain(p)}</p>\n' for p in c['ar']]
     out += ['</div>', '', '</details>', '']
     return '\n'.join(out)
 
