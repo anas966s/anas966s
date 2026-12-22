@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" dir="ltr">
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/hero-vellum-m.svg">
@@ -38,9 +38,13 @@
 <summary>التلميح والحل · Hint and answer</summary>
 <br>
 
-كل حرف تقدّم ثلاث خانات في الترتيب الهجائي.<br>Every letter moved three places.
+كل حرف تقدّم ثلاث خانات في الترتيب الهجائي.
 
-**اهلا بك في بيت الحكمه**<br>**WELCOME TO THE HOUSE OF WISDOM**
+Every letter moved three places.
+
+**اهلا بك في بيت الحكمه**
+
+**WELCOME TO THE HOUSE OF WISDOM**
 
 </details>
 

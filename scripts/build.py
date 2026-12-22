@@ -616,7 +616,7 @@ def picture(name, alt, mobile=True, width='100%'):
 
 def readme():
     plain = lambda s: s.replace('\u00a0', ' ')
-    out = ['<div align="center">', '',
+    out = ['<div align="center" dir="ltr">', '',
            picture('hero', f'{NAME_EN} ({NAME_AR}), {ROLE_EN[0]}, {ROLE_EN[1]}. An astrolabe with the sky over Makkah and a verse by al-Mutanabbi.'), '',
            '<br>', '']
     for key, text, url in LINKS:
@@ -624,8 +624,8 @@ def readme():
     out += ['', '<br><br>', '', picture('treatise', 'Four chapters on studies, craft, company and goals. Full text in the plain text section below.'), '',
             picture('cipher', f'A cipher after al-Kindi: {shift(PLAIN_AR, HIJAI, SHIFT)} / {shift(PLAIN_EN, ABC, SHIFT)}'), '',
             '<details>', '<summary>التلميح والحل · Hint and answer</summary>', '<br>', '',
-            'كل حرف تقدّم ثلاث خانات في الترتيب الهجائي.<br>Every letter moved three places.', '',
-            f'**{PLAIN_AR}**<br>**{PLAIN_EN}**', '', '</details>', '',
+            'كل حرف تقدّم ثلاث خانات في الترتيب الهجائي.', '', 'Every letter moved three places.', '',
+            f'**{PLAIN_AR}**', '', f'**{PLAIN_EN}**', '', '</details>', '',
             picture('colophon', COLOPHON_EN), '', '</div>', '',
             '<details>', '<summary>نسخة نصية · Plain text</summary>', '',
             f'### {NAME_EN} · {NAME_AR}', '', f'{ROLE_EN[0]}, {ROLE_EN[1]}.', '']
