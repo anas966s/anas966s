@@ -17,15 +17,16 @@ from dots import dots
 
 # ------------------------------------------------------------------ WORDS
 RAW = 'https://raw.githubusercontent.com/anas966s/anas966s/main/assets/'
-LINKEDIN = 'https://www.linkedin.com/in/anas-shogdar-1a69bb435'
+LINKS = [('linkedin', 'LinkedIn', 'https://www.linkedin.com/in/anas-shogdar-1a69bb435', '#7fb8ff'),
+         ('x', 'X @anas966s', 'https://x.com/anas966s', '#d5dfda')]
 WORDS = {
  'street': dict(color='#8ff5bd', en='Software engineering', ar='هندسة البرمجيات',
    en_body=['I study it at Umm Al-Qura University in Makkah. Under this street is what I’m learning, one floor at a time.',
-            'At the Tuwaiq Club I helped run the launch and finished the programming and drones tracks of its Al-Qimmah camp. At the Computing Club I’m on the Scientific and Quality of Life committees.',
-            'Off screen: iron five days a week, drag racing, and al-Mutanabbi’s poetry.'],
+            'At the Tuwaiq Club I’m on the Quality of Life committee, helped run the launch, and finished the programming and drones tracks of its Al-Qimmah camp. At the Computing Club I’m on the Scientific and Quality of Life committees.',
+            'Off screen: drag racing and al-Mutanabbi’s poetry.'],
    ar_body=['أدرسها في جامعة أم القرى بمكة، وتحت هذا الشارع كل ما أتعلمه، طابقًا تحت طابق.',
-            'في نادي طويق شاركت في تنظيم حفل التدشين، وأكملت مساري البرمجة والدرونز في معسكر مسار القمة. وفي نادي الحاسب أعمل في اللجنة العلمية ولجنة جودة الحياة.',
-            'وخارج الشاشة: حديد خمسة أيام في الأسبوع، وسباقات سرعة، وشعر المتنبي.']),
+            'في نادي طويق أنا عضو في لجنة جودة الحياة، وشاركت في تنظيم حفل التدشين، وأكملت مساري البرمجة والدرونز في معسكر مسار القمة. وفي نادي الحاسب أعمل في اللجنة العلمية ولجنة جودة الحياة.',
+            'وخارج الشاشة: سباقات السرعة وشعر المتنبي.']),
  'ai': dict(color='#ff9ccb', en='Artificial intelligence', ar='الذكاء الاصطناعي',
    en_body=['Intro to AI at university, the AI specialization at KAUST Academy, generative AI with IBM\u00a0SkillsBuild, and Pathy\u00a0AI. My project FairCode\u00a0AI is about bias in algorithms.'],
    ar_body=['مقدمة في الذكاء الاصطناعي بالجامعة، وتخصص الذكاء الاصطناعي في أكاديمية كاوست، والذكاء التوليدي مع IBM\u00a0SkillsBuild، وPathy\u00a0AI. ومشروعي FairCode\u00a0AI عن التحيّز في الخوارزميات.'],
@@ -175,8 +176,8 @@ def tall(name):
     if 'en_note' in w: y = s.block(28, y + 8, [w['en_note']], 'en', 22.5, 34, 544, NOTE)
     return s.svg(y + 24)
 
-def button():
-    s = Sheet(300, 'LinkedIn'); s.out.append('<rect x="3" y="3" width="294" height="66" fill="#04080c" stroke="#7fb8ff" stroke-width="3"/>'); w = dots('LinkedIn')[0].shape[1] * 3; s.led(150 - w / 2, 53, 'LinkedIn', 3, '#e4f0ff'); return s.svg(72)
+def button(text, frame):
+    s = Sheet(300, text); s.out.append(f'<rect x="3" y="3" width="294" height="66" fill="#04080c" stroke="{frame}" stroke-width="3"/>'); w = dots(text)[0].shape[1] * 3; s.led(150 - w / 2, 53, text, 3, '#e4f0ff'); return s.svg(72)
 
 def moving(name, alt, still):
     """a film, its version for phones, and a still for people who turn motion off or browsers that cannot play it"""
@@ -189,7 +190,7 @@ def plain(t): return t.replace('\u00a0', ' ')
 def readme():
     b64 = base64.b64encode(SOURCE_NOTE.encode()).decode(); W = WORDS
     out = [f'<!-- {b64} -->', '<div dir="ltr">', '', '<br>'.join([moving('city', ALT['film'], 'jpg')] + [x for n in W for x in (moving(n, ALT[n], 'webp'), words(n))]), '', '</div>', '',
-           '<p align="center">', f'<a href="{LINKEDIN}"><img src="{RAW}linkedin.svg" width="240" alt="LinkedIn"></a>', '</p>', '']
+           '<p align="center">'] + [f'<a href="{url}"><img src="{RAW}{key}.svg" width="240" alt="{text}"></a>' for key, text, url, _ in LINKS] + ['</p>', '']
     out += ['<details>', '<summary>ثلاث رسائل مخفية في الصفحة / Three hidden messages</summary>', '',
             f'<p dir="rtl">١. المدينة من فوق مكتوبة بأرقام، والأرقام برنامج. <a href="{RAW}city-map.jpg">هذه خريطتها كاملة</a>.<br>٢. في آخر طابق مصباح بجانب البوابة لا يومض عبثًا.<br>٣. الثالثة لا تراها في الصفحة. اقرأ مصدرها.</p>', '',
             f'<p dir="ltr">1. From above, the city is written in digits, and the digits are a program. <a href="{RAW}city-map.jpg">Here is the full map</a>.<br>2. On the last floor, one lamp beside the gate isn’t blinking at random.<br>3. You can’t see the third one on the page. Read its source.</p>', '',
@@ -207,4 +208,5 @@ if __name__ == '__main__':
     load_fonts(o.fonts); out = Path(o.out); (out / 'assets').mkdir(parents=True, exist_ok=True)
     for n in WORDS:
         for kind, f in (('wide', wide), ('tall', tall)): (out / 'assets' / f'{n}-words-{kind}.svg').write_text(f(n), encoding='utf-8')
-    (out / 'assets' / 'linkedin.svg').write_text(button(), encoding='utf-8'); (out / 'README.md').write_text(readme(), encoding='utf-8')
+    for key, text, _, frame in LINKS: (out / 'assets' / f'{key}.svg').write_text(button(text, frame), encoding='utf-8')
+    (out / 'README.md').write_text(readme(), encoding='utf-8')
