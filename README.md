@@ -17,14 +17,14 @@
 </p>
 
 <details>
-<summary>ثلاث رسائل مخفية في الصفحة · Three hidden messages</summary>
+<summary>ثلاث رسائل مخفية في الصفحة / Three hidden messages</summary>
 
-<p dir="rtl">١. المدينة من فوق مكتوبة بأرقام، والأرقام برنامج.<br>٢. جنب البوابة في آخر طابق لمبة ما ترمش عبث.<br>٣. الثالثة ما تنشاف من الصفحة، تنقرا من مصدرها.</p>
+<p dir="rtl">١. المدينة من فوق مكتوبة بأرقام، والأرقام برنامج.<br>٢. في آخر طابق مصباح بجانب البوابة لا يومض عبثًا.<br>٣. الثالثة لا تراها في الصفحة. اقرأ مصدرها.</p>
 
 <p dir="ltr">1. From above, the city is written in digits, and the digits are a program.<br>2. On the last floor, one lamp beside the gate isn’t blinking at random.<br>3. You can’t see the third one on the page. Read its source.</p>
 
 <details>
-<summary>الحل · Answers</summary>
+<summary>الحل / Answers</summary>
 
 1. MIPS32, big endian: `24020004 3c041001 0000000c 2402000a 0000000c`, then the text `416e6173 2053686f 67646172`. It prints `Anas Shogdar`.
 2. Morse code: `STARS`, from the verse on the roof: settle for nothing below the stars.
@@ -35,15 +35,15 @@
 </details>
 
 <details>
-<summary>نسخة نصية · Plain text</summary>
+<summary>نسخة نصية / Plain text</summary>
 
-### Anas Shogdar · أنس شقدار
+### Anas Shogdar أنس شقدار
 
 #### Software engineering
 
 I study it at Umm Al-Qura University in Makkah. Under this street is what I’m learning, one floor at a time.
 
-At the Tuwaiq Club I helped run the launch and finished the programming and drones tracks of the Al-Qimmah camp. At the Computing Club I work with the Scientific and Quality of Life committees.
+At the Tuwaiq Club I helped run the launch and finished the programming and drones tracks of its Al-Qimmah camp. At the Computing Club I’m on the Scientific and Quality of Life committees.
 
 Off screen: iron five days a week, drag racing, and al-Mutanabbi’s poetry.
 
@@ -61,7 +61,7 @@ Data structures and algorithms, and the discrete structures under them.
 
 #### Machine code
 
-MIPS assembly: registers, memory and system calls.
+MIPS assembly: registers, memory, system calls.
 
 #### Root
 
@@ -89,11 +89,11 @@ To protect a system you have to know every floor of it. My goal is a master’s 
 
 <h4 dir="rtl">لغة الآلة</h4>
 
-<p dir="rtl">لغة التجميع MIPS: المسجلات والذاكرة واستدعاءات النظام.</p>
+<p dir="rtl">لغة التجميع MIPS: مسجلات وذاكرة واستدعاءات نظام.</p>
 
 <h4 dir="rtl">الجذر</h4>
 
-<p dir="rtl">لتحمي نظامًا لا بد أن تعرفه طابقًا طابقًا. هدفي ماجستير في الأمن السيبراني، ثم العمل مهندسًا للأمن السيبراني.</p>
+<p dir="rtl">لتحمي نظامًا لا بد أن تعرفه طابقًا طابقًا. هدفي ماجستير في الأمن السيبراني، ثم العمل فيه مهندسًا.</p>
 
 The city and the rooms are drawn by two small programs in C and a few Python scripts. They are all in [`scripts/`](scripts).
 
