@@ -1,117 +1,93 @@
-<div align="center" dir="ltr">
+<!-- 2YXZhiDZitmC2LHYoyDYp9mE2YXYtdiv2LEg2YrYudix2YEg2KPZg9ir2LEuINij2YfZhNmL2Kcg2KjZgy4= -->
+<div dir="ltr">
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/hero-vellum-m.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/hero-night-m.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/hero-vellum.svg">
-  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/hero-night.svg" width="100%" alt="ANAS SHOGDAR (أنس شقدار), Software Engineering student, Umm Al-Qura University, Makkah. An astrolabe with the sky over Makkah and a verse by al-Mutanabbi.">
-</picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/city-tall.jpg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/city-wide.jpg"><source media="(max-width: 600px)" type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/city-tall.avif"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/city-tall.webp"><source type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/city-wide.avif"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/city-wide.webp" width="100%" align="top" alt="A city at night seen from straight above. Every roof shows a digit of code and the bright ones spell ANAS SHOGDAR. The camera dives and flies through three gates: Backend, AI, Cybersecurity."></picture><br><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/street-tall.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/street-wide.webp"><source media="(max-width: 600px)" type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/street-tall.avif"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/street-tall.webp"><source type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/street-wide.avif"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/street-wide.webp" width="100%" align="top" alt="A neon street: a rooftop sign with the name أنس شقدار, Umm Al-Qura University, the Tuwaiq Club, the Computing Club, a gym, and a red car at a drag strip start."></picture><br><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/street-words-tall.svg"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/street-words-wide.svg" width="100%" align="top" alt="Software engineering. I study it at Umm Al-Qura University in Makkah. Under this street is what I’m learning, one floor at a time. At the Tuwaiq Club I helped run the launch and finished the programming and drones tracks of its Al-Qimmah camp. At the Computing Club I’m on the Scientific and Quality of Life committees. Off screen: iron five days a week, drag racing, and al-Mutanabbi’s poetry."></picture><br><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/ai-tall.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/ai-wide.webp"><source media="(max-width: 600px)" type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/ai-tall.avif"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/ai-tall.webp"><source type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/ai-wide.avif"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/ai-wide.webp" width="100%" align="top" alt="First floor down, artificial intelligence: a neural network lights up layer by layer while a wall of lamps learns to write أنس."></picture><br><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/ai-words-tall.svg"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/ai-words-wide.svg" width="100%" align="top" alt="Artificial intelligence. Intro to AI at university, the AI specialization at KAUST Academy, generative AI with IBM SkillsBuild, and Pathy AI. My project FairCode AI is about bias in algorithms. On the wall: a network of 6,289 weights learning to write my name."></picture><br><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/systems-tall.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/systems-wide.webp"><source media="(max-width: 600px)" type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/systems-tall.avif"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/systems-tall.webp"><source type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/systems-wide.avif"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/systems-wide.webp" width="100%" align="top" alt="Second floor down, building systems: a work board, a robot arm stacking blocks, servers and a database."></picture><br><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/systems-words-tall.svg"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/systems-words-wide.svg" width="100%" align="top" alt="Building systems. My focus is backend and apps: Python, JavaScript from Hsoub Academy, Supabase and Git, on a base of requirements engineering and software engineering foundations. I’m also shaping an interactive bootcamp on risk management."></picture><br><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/algorithms-tall.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/algorithms-wide.webp"><source media="(max-width: 600px)" type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/algorithms-tall.avif"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/algorithms-tall.webp"><source type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/algorithms-wide.avif"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/algorithms-wide.webp" width="100%" align="top" alt="Third floor down, algorithms: a maze being solved and a search tree looking for 42."></picture><br><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/algorithms-words-tall.svg"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/algorithms-words-wide.svg" width="100%" align="top" alt="Algorithms. Data structures and algorithms, and the discrete structures under them. Breadth-first search leaves this maze in 234 steps. The tree finds 42 in four."></picture><br><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/machine-tall.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/machine-wide.webp"><source media="(max-width: 600px)" type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/machine-tall.avif"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/machine-tall.webp"><source type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/machine-wide.avif"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/machine-wide.webp" width="100%" align="top" alt="Fourth floor down, machine code: a MIPS processor and the five instruction program that prints Anas Shogdar."></picture><br><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/machine-words-tall.svg"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/machine-words-wide.svg" width="100%" align="top" alt="Machine code. MIPS assembly: registers, memory, system calls. These are the digits on the city’s roofs. Run them and they print my name."></picture><br><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/root-tall.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/root-wide.webp"><source media="(max-width: 600px)" type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/root-tall.avif"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/root-tall.webp"><source type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/root-wide.avif"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/root-wide.webp" width="100%" align="top" alt="The last floor, root: a small figure in front of a huge gate that is starting to open."></picture><br><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/root-words-tall.svg"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/root-words-wide.svg" width="100%" align="top" alt="Root. To protect a system you have to know every floor of it. My goal is a master’s in cybersecurity, then work as a cybersecurity engineer."></picture>
 
-<br>
+</div>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/anas-shogdar-1a69bb435"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-linkedin-vellum.svg"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-linkedin-night.svg" width="210" alt="LinkedIn"></picture></a>
-<a href="https://x.com/anas_shogdar"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-x-vellum.svg"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-x-night.svg" width="210" alt="X · @anas_shogdar"></picture></a>
+<a href="https://www.linkedin.com/in/anas-shogdar-1a69bb435"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/linkedin.svg" width="240" alt="LinkedIn"></a>
 </p>
 
-<br>
+<details>
+<summary>ثلاث رسائل مخفية في الصفحة / Three hidden messages</summary>
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/treatise-vellum-m.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/treatise-night-m.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/treatise-vellum.svg">
-  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/treatise-night.svg" width="100%" alt="Four chapters on studies, craft, company and goals. Full text in the plain text section below.">
-</picture>
+<p dir="rtl">١. المدينة من فوق مكتوبة بأرقام، والأرقام برنامج. <a href="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/city-map.jpg">هذه خريطتها كاملة</a>.<br>٢. في آخر طابق مصباح بجانب البوابة لا يومض عبثًا.<br>٣. الثالثة لا تراها في الصفحة. اقرأ مصدرها.</p>
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/cipher-vellum-m.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/cipher-night-m.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/cipher-vellum.svg">
-  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/cipher-night.svg" width="100%" alt="A cipher after al-Kindi: ثاهث جن لت جتح ثهذنوا / ZHOFRPH WR WKH KRXVH RI ZLVGRP">
-</picture>
+<p dir="ltr">1. From above, the city is written in digits, and the digits are a program. <a href="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/city-map.jpg">Here is the full map</a>.<br>2. On the last floor, one lamp beside the gate isn’t blinking at random.<br>3. You can’t see the third one on the page. Read its source.</p>
 
 <details>
-<summary>التلميح والحل · Hint and answer</summary>
-<br>
+<summary>الحل / Answers</summary>
 
-كل حرف تقدّم ثلاث خانات في الترتيب الهجائي.
-
-Every letter moved three places.
-
-**اهلا بك في بيت الحكمه**
-
-**WELCOME TO THE HOUSE OF WISDOM**
+1. MIPS32, big endian: `24020004 3c041001 0000000c 2402000a 0000000c`, then the text `416e6173 2053686f 67646172`. It prints `Anas Shogdar`.
+2. Morse code: `STARS`, from the verse on the roof: settle for nothing below the stars.
+3. The comment on the first line of `README.md`, in base64: «من يقرأ المصدر يعرف أكثر. أهلًا بك.»
 
 </details>
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/colophon-vellum-m.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/colophon-night-m.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/colophon-vellum.svg">
-  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/colophon-night.svg" width="100%" alt="Finished in Makkah, 22 December 2026">
-</picture>
-
-</div>
+</details>
 
 <details>
-<summary>نسخة نصية · Plain text</summary>
+<summary>نسخة نصية / Plain text</summary>
 
-### ANAS SHOGDAR · أنس شقدار
+### Anas Shogdar أنس شقدار
 
-Software Engineering student, Umm Al-Qura University, Makkah.
+#### Software engineering
 
-#### On seeking knowledge
+I study it at Umm Al-Qura University in Makkah. Under this street is what I’m learning, one floor at a time.
 
-Software Engineering at Umm Al-Qura University since September 2025: data structures and algorithms, requirements engineering, software engineering foundations, intro to AI and discrete structures.
+At the Tuwaiq Club I helped run the launch and finished the programming and drones tracks of its Al-Qimmah camp. At the Computing Club I’m on the Scientific and Quality of Life committees.
 
-Beyond class: KAUST Academy (AI), Pathy AI, IBM SkillsBuild (generative AI) and Hsoub Academy (JavaScript).
+Off screen: iron five days a week, drag racing, and al-Mutanabbi’s poetry.
 
-#### On the craft
+#### Artificial intelligence
 
-FairCode AI, a design thinking project on detecting bias in AI algorithms.
+Intro to AI at university, the AI specialization at KAUST Academy, generative AI with IBM SkillsBuild, and Pathy AI. My project FairCode AI is about bias in algorithms.
 
-An interactive risk-management bootcamp, still taking shape.
+#### Building systems
 
-Tools: Python, JavaScript, MIPS Assembly, Supabase, Git, VS Code.
+My focus is backend and apps: Python, JavaScript from Hsoub Academy, Supabase and Git, on a base of requirements engineering and software engineering foundations. I’m also shaping an interactive bootcamp on risk management.
 
-#### On good company
+#### Algorithms
 
-Helped organise the Tuwaiq Club launch at UQU, and completed both the Programming & Development and the Drones tracks of Al-Qimmah Camp.
+Data structures and algorithms, and the discrete structures under them.
 
-In the Computing Club: the Scientific and Quality of Life committees.
+#### Machine code
 
-#### On the quest
+MIPS assembly: registers, memory, system calls.
 
-To master backend development, cybersecurity and artificial intelligence.
+#### Root
 
-Then a Master’s in Cybersecurity, and the work of a cybersecurity engineer.
+To protect a system you have to know every floor of it. My goal is a master’s in cybersecurity, then work as a cybersecurity engineer.
 
-<div dir="rtl">
+<h4 dir="rtl">هندسة البرمجيات</h4>
 
-#### في طلب العلم
+<p dir="rtl">أدرسها في جامعة أم القرى بمكة، وتحت هذا الشارع كل ما أتعلمه، طابقًا تحت طابق.</p>
 
-<p dir="rtl">أدرس هندسة البرمجيات في جامعة أم القرى منذ سبتمبر ٢٠٢٥، ومن مقرراتي: هياكل البيانات والخوارزميات، وهندسة المتطلبات، وأسس هندسة البرمجيات، ومقدمة في الذكاء الاصطناعي، والهياكل المتقطعة.</p>
+<p dir="rtl">في نادي طويق شاركت في تنظيم حفل التدشين، وأكملت مساري البرمجة والدرونز في معسكر مسار القمة. وفي نادي الحاسب أعمل في اللجنة العلمية ولجنة جودة الحياة.</p>
 
-<p dir="rtl">وأستزيد من خارج الجامعة: أكاديمية كاوست، وPathy AI، وIBM SkillsBuild، وأكاديمية حسوب.</p>
+<p dir="rtl">وخارج الشاشة: حديد خمسة أيام في الأسبوع، وسباقات سرعة، وشعر المتنبي.</p>
 
-#### في الصنعة
+<h4 dir="rtl">الذكاء الاصطناعي</h4>
 
-<p dir="rtl">FairCode AI: مشروع تفكير تصميمي لكشف التحيّز في خوارزميات الذكاء الاصطناعي.</p>
+<p dir="rtl">مقدمة في الذكاء الاصطناعي بالجامعة، وتخصص الذكاء الاصطناعي في أكاديمية كاوست، والذكاء التوليدي مع IBM SkillsBuild، وPathy AI. ومشروعي FairCode AI عن التحيّز في الخوارزميات.</p>
 
-<p dir="rtl">ومعسكر تفاعلي في إدارة المخاطر، ما زلت أبني فكرته.</p>
+<h4 dir="rtl">بناء الأنظمة</h4>
 
-#### في الصحبة
+<p dir="rtl">تركيزي على الأنظمة الخلفية والتطبيقات: Python، وJavaScript من أكاديمية حسوب، وSupabase، وGit، فوق أساس من هندسة المتطلبات وأسس هندسة البرمجيات. وأطوّر فكرة معسكر تفاعلي في إدارة المخاطر.</p>
 
-<p dir="rtl">شاركت في تنظيم حفل انطلاق نادي طويق بالجامعة، وأتممت في معسكر القمة مسارَي البرمجة والتطوير، والطائرات المسيّرة.</p>
+<h4 dir="rtl">الخوارزميات</h4>
 
-<p dir="rtl">وفي نادي الحاسب أعمل مع اللجنة العلمية ولجنة جودة الحياة.</p>
+<p dir="rtl">هياكل البيانات والخوارزميات، والهياكل المتقطعة التي تقوم عليها.</p>
 
-#### في المطلب
+<h4 dir="rtl">لغة الآلة</h4>
 
-<p dir="rtl">مطلبي إتقان تطوير الأنظمة الخلفية، والأمن السيبراني، والذكاء الاصطناعي.</p>
+<p dir="rtl">لغة التجميع MIPS: مسجلات وذاكرة واستدعاءات نظام.</p>
 
-<p dir="rtl">ثم ماجستير في الأمن السيبراني، فالعمل مهندسًا فيه.</p>
+<h4 dir="rtl">الجذر</h4>
 
-</div>
+<p dir="rtl">لتحمي نظامًا لا بد أن تعرفه طابقًا طابقًا. هدفي ماجستير في الأمن السيبراني، ثم العمل فيه مهندسًا.</p>
+
+The city and the rooms are drawn by two small programs in C and a few Python scripts. They are all in [`scripts/`](scripts).
 
 </details>
