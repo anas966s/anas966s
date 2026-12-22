@@ -22,9 +22,9 @@ LINKS = [('linkedin', 'LinkedIn', 'https://www.linkedin.com/in/anas-shogdar-1a69
 WORDS = {
  'street': dict(color='#8ff5bd', en='Software engineering', ar='هندسة البرمجيات',
    en_body=['I study it at Umm Al-Qura University in Makkah. Under this street is what I’m learning, one floor at a time.',
-            'At the Tuwaiq Club I’m on the Quality of Life committee, helped run the launch, and finished the programming and drones tracks of its Al-Qimmah camp. At the Computing Club I’m on the Scientific and Quality of Life committees.'],
+            'At the Tuwaiq Club I’m on the Quality of Life committee, helped run the launch, and finished the programming and drones tracks of its Al-Qimmah camp. At the Computing Club I’m a member of the Scientific and Quality of Life committees.'],
    ar_body=['أدرسها في جامعة أم القرى بمكة، وتحت هذا الشارع كل ما أتعلمه، طابقًا تحت طابق.',
-            'في نادي طويق أنا عضو في لجنة جودة الحياة، وشاركت في تنظيم حفل التدشين، وأكملت مساري البرمجة والدرونز في معسكر مسار القمة. وفي نادي الحاسب أعمل في اللجنة العلمية ولجنة جودة الحياة.']),
+            'في نادي طويق أنا عضو في لجنة جودة الحياة، وشاركت في تنظيم حفل التدشين، وأكملت مساري البرمجة والدرونز في معسكر مسار القمة. وفي نادي الحاسب أنا عضو في اللجنة العلمية ولجنة جودة الحياة.']),
  'ai': dict(color='#ff9ccb', en='Artificial intelligence', ar='الذكاء الاصطناعي',
    en_body=['Intro to AI at university, the AI specialization at KAUST Academy, generative AI with IBM\u00a0SkillsBuild, and Pathy\u00a0AI. My project FairCode\u00a0AI is about bias in algorithms.'],
    ar_body=['مقدمة في الذكاء الاصطناعي بالجامعة، وتخصص الذكاء الاصطناعي في أكاديمية كاوست، والذكاء التوليدي مع IBM\u00a0SkillsBuild، وPathy\u00a0AI. ومشروعي FairCode\u00a0AI عن التحيّز في الخوارزميات.'],
