@@ -618,10 +618,11 @@ def readme():
     plain = lambda s: s.replace('\u00a0', ' ')
     out = ['<div align="center" dir="ltr">', '',
            picture('hero', f'{NAME_EN} ({NAME_AR}), {ROLE_EN[0]}, {ROLE_EN[1]}. An astrolabe with the sky over Makkah and a verse by al-Mutanabbi.'), '',
-           '<br>', '']
+           '<br>', '',
+           '<p align="center">']   # GitHub splits a link from its <picture> unless a block tag opens the line
     for key, text, url in LINKS:
         out.append(f'<a href="{url}">' + picture(f'seal-{key}', text, False, '210') + '</a>')
-    out += ['', '<br><br>', '', picture('treatise', 'Four chapters on studies, craft, company and goals. Full text in the plain text section below.'), '',
+    out += ['</p>', '', '<br>', '', picture('treatise', 'Four chapters on studies, craft, company and goals. Full text in the plain text section below.'), '',
             picture('cipher', f'A cipher after al-Kindi: {shift(PLAIN_AR, HIJAI, SHIFT)} / {shift(PLAIN_EN, ABC, SHIFT)}'), '',
             '<details>', '<summary>التلميح والحل · Hint and answer</summary>', '<br>', '',
             'كل حرف تقدّم ثلاث خانات في الترتيب الهجائي.', '', 'Every letter moved three places.', '',
