@@ -621,7 +621,8 @@ def readme():
            '<br>', '',
            '<p align="center">']   # GitHub splits a link from its <picture> unless a block tag opens the line
     for key, text, url in LINKS:
-        out.append(f'<a href="{url}">' + picture(f'seal-{key}', text, False, '210') + '</a>')
+        button = ''.join(line.strip() for line in picture(f'seal-{key}', text, False, '210').splitlines())
+        out.append(f'<a href="{url}">{button}</a>')
     out += ['</p>', '', '<br>', '', picture('treatise', 'Four chapters on studies, craft, company and goals. Full text in the plain text section below.'), '',
             picture('cipher', f'A cipher after al-Kindi: {shift(PLAIN_AR, HIJAI, SHIFT)} / {shift(PLAIN_EN, ABC, SHIFT)}'), '',
             '<details>', '<summary>التلميح والحل · Hint and answer</summary>', '<br>', '',

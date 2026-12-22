@@ -10,14 +10,8 @@
 <br>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/anas-shogdar-1a69bb435"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-linkedin-vellum.svg">
-  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-linkedin-night.svg" width="210" alt="LinkedIn">
-</picture></a>
-<a href="https://x.com/anas_shogdar"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-x-vellum.svg">
-  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-x-night.svg" width="210" alt="X · @anas_shogdar">
-</picture></a>
+<a href="https://www.linkedin.com/in/anas-shogdar-1a69bb435"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-linkedin-vellum.svg"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-linkedin-night.svg" width="210" alt="LinkedIn"></picture></a>
+<a href="https://x.com/anas_shogdar"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-x-vellum.svg"><img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-x-night.svg" width="210" alt="X · @anas_shogdar"></picture></a>
 </p>
 
 <br>
