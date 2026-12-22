@@ -1,53 +1,117 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Anas Shogdar, Software Engineering student at Umm Al-Qura University"/>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/hero-vellum-m.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/hero-night-m.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/hero-vellum.svg">
+  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/hero-night.svg" width="100%" alt="ANAS SHOGDAR (أنس شقدار), Software Engineering student, Umm Al-Qura University, Makkah. An astrolabe with the sky over Makkah and a verse by al-Mutanabbi.">
+</picture>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=7aa2f7)](https://www.linkedin.com/in/anas-shogdar-1a69bb435)
-[![X](https://img.shields.io/badge/@anas__shogdar-0d1117?style=for-the-badge&logo=x&logoColor=white)](https://x.com/anas_shogdar)
+<br>
 
-<br/>
+<a href="https://www.linkedin.com/in/anas-shogdar-1a69bb435"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-linkedin-vellum.svg">
+  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-linkedin-night.svg" width="210" alt="LinkedIn">
+</picture></a>
+<a href="https://x.com/anas_shogdar"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-x-vellum.svg">
+  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/seal-x-night.svg" width="210" alt="X · @anas_shogdar">
+</picture></a>
 
-<img src="assets/bento.svg" width="100%" alt="Focus: backend, cybersecurity and AI. Studies, training, community work and goals."/>
+<br><br>
 
-</div>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/treatise-vellum-m.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/treatise-night-m.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/treatise-vellum.svg">
+  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/treatise-night.svg" width="100%" alt="Four chapters on studies, craft, company and goals. Full text in the plain text section below.">
+</picture>
 
-## `$ ls ./projects`
-
-| Project | What it is |
-|---|---|
-| **FairCode AI** | Design Thinking project on detecting algorithmic bias in AI |
-| **Risk-management bootcamp** | Interactive concept, currently in development |
-
-## `$ cat stack.txt`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,js,supabase,git,github,vscode&theme=dark" alt="Python, JavaScript, Supabase, Git, GitHub, VS Code"/>
-
-`MIPS Assembly`
-
-</div>
-
-## `$ echo $OFFLINE`
-
-Weightlifting · Cars and drag racing · Al-Mutanabbi's poetry
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/cipher-vellum-m.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/cipher-night-m.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/cipher-vellum.svg">
+  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/cipher-night.svg" width="100%" alt="A cipher after al-Kindi: ثاهث جن لت جتح ثهذنوا / ZHOFRPH WR WKH KRXVH RI ZLVGRP">
+</picture>
 
 <details>
-<summary><b>اقرأ بالعربية</b></summary>
-<br/>
-<div dir="rtl">
+<summary>التلميح والحل · Hint and answer</summary>
+<br>
 
-أنا **أنس عبدالستار شقدار**، طالب هندسة برمجيات في **جامعة أم القرى** بمكة المكرمة.
+كل حرف تقدّم ثلاث خانات في الترتيب الهجائي.<br>Every letter moved three places.
 
-**اهتماماتي:** تطوير الواجهات الخلفية، والأمن السيبراني، والذكاء الاصطناعي.
+**اهلا بك في بيت الحكمه**<br>**WELCOME TO THE HOUSE OF WISDOM**
 
-**مشاريعي ومشاركاتي:**
-- مشروع FairCode AI لكشف التحيز في خوارزميات الذكاء الاصطناعي
-- أعمل حاليًا على معسكر تفاعلي في إدارة المخاطر
-- أكملت مساري البرمجة والتطوير، والدرونز، في معسكر القمة (نادي طويق)
-- عضو في نادي طويق ونادي الحاسب بالجامعة
+</details>
 
-**هدفي:** ماجستير في الأمن السيبراني، ثم العمل مهندسًا للأمن السيبراني.
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/colophon-vellum-m.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/colophon-night-m.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/colophon-vellum.svg">
+  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/colophon-night.svg" width="100%" alt="Finished in Makkah, 22 December 2026">
+</picture>
 
 </div>
+
+<details>
+<summary>نسخة نصية · Plain text</summary>
+
+### ANAS SHOGDAR · أنس شقدار
+
+Software Engineering student, Umm Al-Qura University, Makkah.
+
+#### On seeking knowledge
+
+Software Engineering at Umm Al-Qura University since September 2025: data structures and algorithms, requirements engineering, software engineering foundations, intro to AI and discrete structures.
+
+Beyond class: KAUST Academy (AI), Pathy AI, IBM SkillsBuild (generative AI) and Hsoub Academy (JavaScript).
+
+#### On the craft
+
+FairCode AI, a design thinking project on detecting bias in AI algorithms.
+
+An interactive risk-management bootcamp, still taking shape.
+
+Tools: Python, JavaScript, MIPS Assembly, Supabase, Git, VS Code.
+
+#### On good company
+
+Helped organise the Tuwaiq Club launch at UQU, and completed both the Programming & Development and the Drones tracks of Al-Qimmah Camp.
+
+In the Computing Club: the Scientific and Quality of Life committees.
+
+#### On the quest
+
+To master backend development, cybersecurity and artificial intelligence.
+
+Then a Master’s in Cybersecurity, and the work of a cybersecurity engineer.
+
+<div dir="rtl">
+
+#### في طلب العلم
+
+أدرس هندسة البرمجيات في جامعة أم القرى منذ سبتمبر ٢٠٢٥، ومن مقرراتي: هياكل البيانات والخوارزميات، وهندسة المتطلبات، وأسس هندسة البرمجيات، ومقدمة في الذكاء الاصطناعي، والهياكل المتقطعة.
+
+وأستزيد من خارج الجامعة: أكاديمية كاوست، وPathy AI، وIBM SkillsBuild، وأكاديمية حسوب.
+
+#### في الصنعة
+
+FairCode AI: مشروع تفكير تصميمي لكشف التحيّز في خوارزميات الذكاء الاصطناعي.
+
+ومعسكر تفاعلي في إدارة المخاطر، ما زلت أبني فكرته.
+
+#### في الصحبة
+
+شاركت في تنظيم حفل انطلاق نادي طويق بالجامعة، وأتممت في معسكر القمة مسارَي البرمجة والتطوير، والطائرات المسيّرة.
+
+وفي نادي الحاسب أعمل مع اللجنة العلمية ولجنة جودة الحياة.
+
+#### في المطلب
+
+مطلبي إتقان تطوير الأنظمة الخلفية، والأمن السيبراني، والذكاء الاصطناعي.
+
+ثم ماجستير في الأمن السيبراني، فالعمل مهندسًا فيه.
+
+</div>
+
 </details>
