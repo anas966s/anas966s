@@ -28,7 +28,12 @@
 
 <p dir="rtl">مقدمة في الذكاء الاصطناعي بالجامعة، والذكاء التوليدي مع IBM SkillsBuild، وPathy AI. ومشروعي FairCode AI عن التحيّز في الخوارزميات.</p>
 
-<p dir="rtl"><sub>على الجدار: شبكة من 6,289 وزنًا تتعلم كتابة اسمي.</sub></p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/preview/assets/wall-m.svg">
+  <img src="https://raw.githubusercontent.com/anas966s/anas966s/preview/assets/wall.svg" width="100%" alt="جدار معرض عليه خمس صور من تدريب شبكة عصبية، من ضجيج إلى اسم أنس، وشخص يتأمل الأخيرة">
+</picture>
+
+<blockquote dir="rtl">على الجدار: شبكة من 6,289 وزنًا تتعلم كتابة اسمي.</blockquote>
 
 <h3 dir="rtl">بناء الأنظمة</h3>
 
@@ -38,17 +43,32 @@
 
 <p dir="rtl">هياكل البيانات والخوارزميات، والهياكل المتقطعة التي تقوم عليها.</p>
 
-<p dir="rtl"><sub>البحث بالعرض يخرج من المتاهة في 234 خطوة، والشجرة تصل إلى 42 في أربع.</sub></p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/preview/assets/search-m.svg">
+  <img src="https://raw.githubusercontent.com/anas966s/anas966s/preview/assets/search.svg" width="100%" alt="مخطط متاهة مرسوم فيها طريق الخروج، وبجانبها شجرة بحث طريقها 64 ثم 31 ثم 50 ثم 42">
+</picture>
+
+<blockquote dir="rtl">البحث بالعرض يخرج من المتاهة في 234 خطوة، والشجرة تصل إلى 42 في أربع.</blockquote>
 
 <h3 dir="rtl">لغة الآلة</h3>
 
 <p dir="rtl">لغة التجميع MIPS: مسجلات وذاكرة واستدعاءات نظام.</p>
 
-<p dir="rtl"><sub>هذه الأرقام نفسها على أسطح المدينة. شغّلها تطبع اسمي.</sub></p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/preview/assets/roofs-m.svg">
+  <img src="https://raw.githubusercontent.com/anas966s/anas966s/preview/assets/roofs.svg" width="100%" alt="مدينة من فوق، على كل سطح رقم ست عشري">
+</picture>
+
+<blockquote dir="rtl">هذه الأرقام نفسها على أسطح المدينة. شغّلها تطبع اسمي.</blockquote>
 
 <h3 dir="rtl">الجذر</h3>
 
 <p dir="rtl">لتحمي نظامًا لا بد أن تعرفه طابقًا طابقًا. هدفي ماجستير في الأمن السيبراني، ثم العمل فيه مهندسًا.</p>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/preview/assets/gate-m.svg">
+  <img src="https://raw.githubusercontent.com/anas966s/anas966s/preview/assets/gate.svg" width="100%" alt="بوابة عالية بين مصراعيها خط ضوء، أمامها شخص، وسيارة تنتظر في الظلام، وبجانبها مصباح صغير يومض">
+</picture>
 
 </details>
 
@@ -83,7 +103,7 @@ Intro to AI at university, generative AI with IBM SkillsBuild, and Pathy AI. My 
   <img src="https://raw.githubusercontent.com/anas966s/anas966s/preview/assets/wall.svg" width="100%" alt="A gallery wall in elevation: a neural network after 0, 14, 22, 55 and 2600 steps of training, from noise to the name أنس. Someone is looking at the last picture.">
 </picture>
 
-<samp>On the wall: a network of 6,289 weights learning to write my name.</samp>
+> <samp>On the wall: a network of 6,289 weights learning to write my name.</samp>
 
 ```kdl
 anas@uqu-dev:ai$ cd systems
@@ -106,7 +126,7 @@ Data structures and algorithms, and the discrete structures under them.
   <img src="https://raw.githubusercontent.com/anas966s/anas966s/preview/assets/search.svg" width="100%" alt="A maze in plan with the way out drawn through it, and a search tree with 64, 31, 50 and 42 marked.">
 </picture>
 
-<samp>Breadth-first search leaves this maze in 234 steps. The tree finds 42 in four.</samp>
+> <samp>Breadth-first search leaves this maze in 234 steps. The tree finds 42 in four.</samp>
 
 ```kdl
 anas@uqu-dev:algorithms$ cd machine
@@ -121,7 +141,7 @@ MIPS assembly: registers, memory, system calls.
   <img src="https://raw.githubusercontent.com/anas966s/anas966s/preview/assets/roofs.svg" width="100%" alt="A city from above, one hexadecimal digit on every roof: 24020004 3c041001 0000000c 2402000a 0000000c 416e6173 2053686f 67646172 00000000">
 </picture>
 
-<samp>These are the digits on the city’s roofs. Run them and they print my name.</samp>
+> <samp>These are the digits on the city’s roofs. Run them and they print my name.</samp>
 
 ```kdl
 anas@uqu-dev:machine$ spim -f name.s | tail -1
