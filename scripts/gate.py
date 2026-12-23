@@ -10,7 +10,7 @@ def morse(word, u):
     return on, t
 def frames(name, T, marks): return f'@keyframes {name}{{' + ''.join(f'{n(t / T * 100)}%{{{css}}}' for t, css in marks) + '}'
 
-def gate(path, tall=False, word='ONE', T=16.0, u=.25):
+def gate(path, tall=False, word='BUG', T=16.0, u=.2):
     W, H = (600, 580) if tall else (1200, 480); s = Sheet(W, H, 'A tall gate that opens, and one small lamp beside it'); cx, floor, gw, top = W / 2, H - 98, 136, 64; lead = .5; on, end = morse(word, u); go = lead + end + .1; opened, shut, closed = go + 3.0, go + 5.0, go + 7.6; E = 'animation-timing-function:cubic-bezier(.6,0,.25,1)'
     anim = lambda name: f'style="animation:{name} {n(T)}s infinite"'; org = f'transform-origin:{n(cx)}px {n(floor)}px'
     move = lambda name, a, b: s.css.append(frames(name, T, [(0, a), (go, a + ';' + E), (opened, b), (shut, b + ';' + E), (closed, a), (T, a)]))

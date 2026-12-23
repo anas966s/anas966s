@@ -8,7 +8,7 @@
 #include <stdint.h>
 typedef unsigned char u8; typedef struct { float r, g, b; } V;
 static int W, H, street, px, py, rows, cw, ch, tall; static float S, ck, tx, adv, low, fs, pad;
-static u8 *letters, *quote, *by, *who, *prompt[3], *typed, *name, *atlas, *car, *hex; static float *half, *edge; static int hw, hh;
+static u8 *letters, *quote, *prompt[3], *typed, *name, *atlas, *car, *hex; static float *half, *edge; static int hw, hh;
 static u8 *load(const char *d, const char *f, size_t n) { char p[512]; snprintf(p, 512, "%s/%s.u8", d, f); FILE *q = fopen(p, "rb"); u8 *a = calloc(n, 1); if (!q || fread(a, 1, n, q) != n) { fprintf(stderr, "missing %s\n", p); exit(1); } fclose(q); return a; }
 static inline float cl(float x, float a, float b) { return x < a ? a : x > b ? b : x; }
 static inline float ss(float a, float b, float x) { x = cl((x - a) / (b - a), 0, 1); return x * x * (3 - 2 * x); }
@@ -76,7 +76,7 @@ static void frame(float t, int fi, uint16_t *out, float *haze, float *lum) {
     }
     // the street itself
     float ly2 = fabsf(y + .5f - street) / S; if (ly2 < 1.6f) { float z = (x - xl) / S, pool = onroad * (z > 0 ? 1 / (1 + powf(z / 90, 2)) : 1 / (1 + powf(z / 26, 2))), base = ss(0, .12f, (float)x / W) * ss(0, .12f, 1 - (float)x / W), k = cl(1.25f - ly2, 0, 1); int under = y < street ? letters[y * W + x] : 0; c = mix(c, EDGE, k * base * (1 - under / 255.f)); c = add(c, HOT, k * pool * .8f * (1 - under / 255.f)); }
-    int i = y * W + x; if (quote[i]) c = mix(c, SOFT, quote[i] / 255.f); if (by[i]) c = mix(c, DIM, by[i] / 255.f); if (who[i]) c = mix(c, (V){.335f, .368f, .405f}, who[i] / 255.f); if (name[i]) c = mix(c, TEXT, name[i] / 255.f);
+    int i = y * W + x; if (quote[i]) c = mix(c, SOFT, quote[i] / 255.f); if (name[i]) c = mix(c, TEXT, name[i] / 255.f);
     if (prompt[0][i]) c = mix(c, LEAF, prompt[0][i] / 255.f); if (prompt[1][i]) c = mix(c, SOFT, prompt[1][i] / 255.f); if (prompt[2][i]) c = mix(c, CYAN, prompt[2][i] / 255.f);
     // whoami
     float done = 7.3f; int n = t < .35f ? 0 : t < done ? (int)cl((t - .35f) / .115f + 1, 0, 6) : 0; if (typed[i] && x < tx + n * adv) c = mix(c, TEXT, typed[i] / 255.f);
@@ -87,7 +87,7 @@ static void frame(float t, int fi, uint16_t *out, float *haze, float *lum) {
 int main(int n, char **v) {
   const char *d = v[1]; float fps = atof(v[2]); T = atof(v[3]); char p[512]; snprintf(p, 512, "%s/meta.txt", d); FILE *f = fopen(p, "r"); float a[16]; for (int i = 0; i < 16; i++) if (fscanf(f, "%f", a + i) != 1) return 1; fclose(f);
   allon = getenv("STILL") != NULL; W = a[0]; H = a[1]; S = a[2]; street = a[3]; px = a[4]; py = a[5]; rows = a[6]; cw = a[7]; ch = a[8]; ck = a[9]; tx = a[10]; adv = a[11]; low = a[12]; fs = a[13]; pad = a[14]; tall = a[15]; size_t N = (size_t)W * H;
-  letters = load(d, "letters", N); quote = load(d, "quote", N); by = load(d, "by", N); who = load(d, "who", N); prompt[0] = load(d, "prompt0", N); prompt[1] = load(d, "prompt1", N); prompt[2] = load(d, "prompt2", N); typed = load(d, "typed", N); name = load(d, "name", N); atlas = load(d, "atlas", 16 * px * py); car = load(d, "car", 3 * cw * ch); hex = load(d, "hex", 72);
+  letters = load(d, "letters", N); quote = load(d, "quote", N); prompt[0] = load(d, "prompt0", N); prompt[1] = load(d, "prompt1", N); prompt[2] = load(d, "prompt2", N); typed = load(d, "typed", N); name = load(d, "name", N); atlas = load(d, "atlas", 16 * px * py); car = load(d, "car", 3 * cw * ch); hex = load(d, "hex", 72);
   hw = W / 2; hh = H / 2; half = calloc(hw * hh, 4); for (int y = 0; y < hh; y++) for (int x = 0; x < hw; x++) half[y * hw + x] = (letters[2 * y * W + 2 * x] + letters[2 * y * W + 2 * x + 1] + letters[(2 * y + 1) * W + 2 * x] + letters[(2 * y + 1) * W + 2 * x + 1]) / 1020.f;
   edge = calloc(W, 4); float *co = calloc(W, 4); for (int x = 0; x < W; x++) { for (int y = street - 120 * S; y < street; y++) co[x] += letters[y * W + x] / 255.f / (120 * S); } for (int x = 0; x < W; x++) { float s = 0, w = 0; for (int k = -(int)(7 * S); k <= 7 * S; k++) if (x + k >= 0 && x + k < W) { float g = expf(-k * k / (9 * S * S)); s += g * co[x + k]; w += g; } edge[x] = cl(s / w * 2.2f, 0, 1); }
   uint16_t *out = malloc(N * 6); float *haze = calloc(2 * hw * hh, 4), *lum = malloc(N * 12); int F = (int)(fps * T + .5f);

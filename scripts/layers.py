@@ -7,7 +7,7 @@ from lettering import Face
 WORDS = '24020004 3c041001 0000000c 2402000a 0000000c 416e6173 2053686f 67646172 00000000'.split(); HEX = ''.join(WORDS)
 mono, thin = Face('ibm-plex-mono-latin-400-normal.woff2'), Face('big-shoulders-display-latin-300-normal.woff2')
 ar, ar_light = Face('ibm-plex-sans-arabic-arabic-400-normal.woff2'), Face('ibm-plex-sans-arabic-arabic-300-normal.woff2')
-PROMPT, TYPED = 'anas@uqu-dev:~$', 'whoami'
+SAID, TYPED = 'الكود الكامل عمره ما انوجد', 'whoami'
 
 def ink(ctx, face, text, x, y, size, track=0, align='l'):
     w, gl = face.shape(text, size, track); x -= w if align == 'r' else w / 2 if align == 'c' else 0; k = size / face.upm
@@ -54,10 +54,7 @@ def build(tall, out):
         room = W - 2 * pad; z = 100 * room / (thin.shape(word, 100)[0] + track * 100 * (len(word) - 1)); cap = thin.cap / thin.upm * z; place.append((word, pad, y + cap, z, track * z)); y += cap + (28 if i < len(words) - 1 else 0)
     rows = 11 if tall else 10; street = round(y * S) / S; low = street + rows * py / S + (26 if tall else 6); H = low + 26; PW, PH = round(W * S), round(H * S) // 2 * 2
     L = Plate(PW, PH, S); [ink(L.c, thin, w, x, yy, z, t) for w, x, yy, z, t in place]; L.array().tofile(out / 'letters.u8')
-    said, who, eng = 'وجدتُ جميع ذلك عددًا', 'الخوارزمي', 'I found that all of it is number'; Q, K, D = (Plate(PW, PH, S) for _ in range(3)); ink(Q.c, ar_light, said, W - pad, q_y, q_s, align='r'); qw = ar_light.shape(said, q_s)[0]
-    ink(D.c, ar_light, who, W - pad - qw - q_s * .6, q_y, q_s, align='r')
-    if not tall: e = ink(K.c, mono, eng, pad, q_y - 1, 14.5); ink(D.c, mono, 'al-Khwarizmi', pad + e + 17, q_y - 1, 14.5)
-    Q.array().tofile(out / 'quote.u8'); K.array().tofile(out / 'by.u8'); D.array().tofile(out / 'who.u8')
+    Q = Plate(PW, PH, S); ink(Q.c, ar_light, SAID, W - pad, q_y, q_s, align='r'); Q.array().tofile(out / 'quote.u8')
     x = pad; cols = []
     for part, colour in (('anas@uqu-dev', 0), (':', 1), ('~', 2), ('$', 1)): cols.append((part, colour, x)); x += mono.shape(part, f)[0]
     for j in range(3):

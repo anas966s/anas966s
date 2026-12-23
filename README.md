@@ -11,7 +11,7 @@
   <source media="(max-width: 600px)" type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/header-m.avif">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/header-m.webp">
   <source type="image/avif" srcset="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/header.avif">
-  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/header.webp" width="100%" alt="Anas Shogdar أنس شقدار. Tall letters on a dark street. A car passes behind them and its headlights wake them one by one, while the reflection under the street is written in digits. Above: وجدتُ جميع ذلك عددًا, I found that all of it is number, al-Khwarizmi">
+  <img src="https://raw.githubusercontent.com/anas966s/anas966s/main/assets/header.webp" width="100%" alt="Anas Shogdar أنس شقدار. Tall letters on a dark street. A car passes behind them and its headlights wake them one by one, while the reflection under the street is written in digits. Above: الكود الكامل عمره ما انوجد">
 </picture>
 
 <p>
@@ -196,7 +196,7 @@ To protect a system you have to know every floor of it. My goal is a master’s 
 <summary>الحل / Answers</summary>
 
 1. MIPS32, big endian: `24020004 3c041001 0000000c 2402000a 0000000c`, then the text `416e6173 2053686f 67646172`. It prints `Anas Shogdar`.
-2. Morse code: `ONE`. The sentence on the roof goes on: «ووجدت جميع الأعداد إنما تركبت من الواحد», all numbers are made of one. The gate opens when the lamp has said it.
+2. Morse code: `BUG`. Perfect code has never existed, so there is always one somewhere, and it is what opens the gate.
 3. The comment on the first line of `README.md`, in base64: «من يقرأ المصدر يعرف أكثر. أهلًا بك.»
 
 </details>
