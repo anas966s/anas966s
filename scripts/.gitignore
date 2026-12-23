@@ -1,5 +1,5 @@
-fonts/
+fonts
 out/
 __pycache__/
-city
-vox
+drive
+lines.so

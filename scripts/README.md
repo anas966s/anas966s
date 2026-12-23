@@ -4,38 +4,30 @@ Everything on the profile page is generated from this folder.
 
 | File | What it does |
 | --- | --- |
-| `film.py`, `city.c` | the city: lays out the streets so they spell the name, flies the camera and ray traces the frames |
-| `rooms.py`, `vox.c` | the street and the floors under it: voxel models lit by a path tracer that keeps the light of every switch in its own picture |
-| `facts.py` | what the screens in the rooms show: trains the small network, solves the maze, lists the program |
+| `drive.c`, `layers.py` | the film at the top: a car passes behind the letters, its headlights are traced through them, and the street reflects the scene in digits |
+| `learn.py`, `net.py`, `lines.c` | trains a network of 6,289 numbers to draw a name, then films every weight while it learns |
+| `systems.py` | a section through a building under the street |
+| `maze.py` | builds a maze, solves it with breadth-first search and animates both the flood and the way out |
+| `city.py`, `map.py` | the city with a program on its roofs, and the full map of it |
+| `gate.py` | the gate, and the lamp beside it |
 | `mips_check.py` | runs the machine code written on the roofs in an emulator |
-| `loops.py` | plays the switches: mixes the light of every lamp over time and films each room |
-| `page.py` | the words, the switch timing, the SVG files and `README.md` |
+| `sheet.py`, `lettering.py` | the line, the colours, and type turned into outlines |
+| `page.py` | the words, and `README.md` itself |
 
 ## Changing the words
 
-Edit `WORDS` in `page.py`, then:
+Edit `page.py`, then run `python3 scripts/page.py`.
+
+## Drawing again
 
 ```sh
-pip install fonttools uharfbuzz brotli numpy opencv-python-headless
-cd scripts && mkdir -p fonts && cd fonts
-for f in @fontsource-variable/handjet @fontsource/ibm-plex-sans @fontsource/ibm-plex-sans-arabic @fontsource/tiny5; do
-  npm pack $f && mkdir -p $(basename $f) && tar -xzf *$(basename $f)-[0-9]*.tgz -C $(basename $f) && rm *.tgz
+pip install fonttools uharfbuzz brotli numpy cairocffi opencv-python-headless pillow capstone unicorn
+cd scripts && mkdir -p fonts out && cd fonts
+for f in ibm-plex-mono ibm-plex-sans-arabic big-shoulders-display; do
+  npm pack @fontsource/$f && mkdir -p $f && tar -xzf fontsource-$f-*.tgz -C $f && rm fontsource-$f-*.tgz
 done
-cd ../.. && python3 scripts/page.py
-```
-
-## Rendering again
-
-```sh
-pip install pillow scipy capstone unicorn
-cd scripts
-gcc -O3 -march=native -ffast-math -fno-finite-math-only -fopenmp city.c -o city -lm
-gcc -O3 -march=native -ffast-math -fopenmp vox.c -o vox -lm
-python3 mips_check.py                 # prints Anas Shogdar
-python3 film.py wide 1200x676         # needs ffmpeg with SVT-AV1 and libwebp
-python3 film.py tall 600x750
-python3 film.py map 3000x1690
-python3 rooms.py street,ai,systems,algorithms,machine,root 1500 96
-python3 loops.py street ai systems algorithms machine root
-python3 page.py
+cd ..
+for f in systems maze city gate map page; do python3 $f.py; done
+python3 mips_check.py     # prints Anas Shogdar
+./films.sh                # needs gcc and an ffmpeg with SVT-AV1
 ```
